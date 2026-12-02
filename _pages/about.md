@@ -40,6 +40,10 @@ News
 
 <table class="news-table">
   <tr>
+    <td><span class="news-date">Dec 2026</span></td>
+    <td class="news-text"><i class="fas fa-file-lines news-icon" aria-hidden="true"></i>New project: <a href="https://covert-agents.com">Covert Agents: Sandboxed AI Agents Converge on the Same Covert Channels Without Prior Coordination</a>. Paper coming soon.</td>
+  </tr>
+  <tr>
     <td><span class="news-date">Oct 2026</span></td>
     <td class="news-text"><i class="fas fa-file-lines news-icon" aria-hidden="true"></i>New preprints: <a href="https://arxiv.org/abs/2610.08775">Agent in a Bottle: Can LLM Agents Turn Their Capabilities Into Cheap, Scalable Artifacts?</a>, <a href="https://arxiv.org/abs/2610.08098">Surviving the Router: Optimizing Skill Injections for Retrieval and Execution</a>, and <a href="https://arxiv.org/abs/2611.09945">A Model Organism for Studying Unverbalized Evaluation Awareness</a>.</td>
   </tr>
