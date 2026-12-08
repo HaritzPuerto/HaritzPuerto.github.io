@@ -9,11 +9,11 @@ redirect_from:
 
 {% include base_path %}
 
-Full résumé available as a [PDF]({{ "/assets/cv/haritz_resume_2025.pdf" | prepend: site.baseurl }}).
+Full résumé available as a [PDF]({{ "/assets/cv/haritz_resume_2027.pdf" | prepend: site.baseurl }}).
 
 Education
 ======
-* Ph.D. in Computer Science, TU Darmstadt, June 2022 - Jan. 2026
+* Ph.D. in Computer Science (*Summa Cum Laude*), TU Darmstadt, June 2021 - Sept. 2026
 * M.S. in Computer Science, KAIST, Sept. 2018 - March 2021
 * B.Sc. in Computer Science & Engineering (*Summa Cum Laude*), University of Malaga, Sept. 2012 - July 2017
 
