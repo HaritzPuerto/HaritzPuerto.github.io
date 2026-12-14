@@ -68,6 +68,9 @@
       {% if author.semantic %}
         <li><a href="{{ author.semantic }}"><i class="ai ai-semantic-scholar ai-fw icon-pad-right"></i>Semantic Scholar</a></li>
       {% endif %}
+      {% if author.huggingface %}
+        <li><a href="{{ author.huggingface }}"><span class="icon-pad-right" aria-hidden="true">🤗</span>Hugging Face</a></li>
+      {% endif %}
       {% if author.ssrn %}
         <li><a href="{{ author.ssrn }}"><i class="ai ai-ssrn ai-fw icon-pad-right"></i>SSRN</a></li>
       {% endif %}

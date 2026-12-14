@@ -38,7 +38,8 @@ author:
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : # URL
-  semantic         : "https://www.semanticscholar.org/author/Haritz-Puerto-San-Roman/1389023854"
+  semantic         : # URL
+  huggingface      : "https://huggingface.co/haritzpuerto"
   ssrn             : # URL
   pubmed           : # URL
   researchgate     : # URL
